@@ -21,7 +21,7 @@ let package = Package(
     dependencies: [
         // Unpacks the summer camps spreadsheet (an XLSX file is a ZIP archive);
         // Foundation's XMLParser reads the parts. Pinned to an exact release.
-        .package(url: "https://github.com/weichsel/ZIPFoundation.git", exact: "0.9.20"),
+        .package(url: "https://github.com/weichsel/ZIPFoundation.git", exact: "0.9.21"),
     ],
     targets: [
         // The organisation's people and the About topics as typed values; their
